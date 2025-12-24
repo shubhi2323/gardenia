@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll / iOS-like feel */
+* { scroll-behavior: smooth; }
+
+/* Hide default file input text */
+input[type="file"] { color: transparent; }
